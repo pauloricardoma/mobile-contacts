@@ -1,0 +1,54 @@
+{
+  "schools": {
+    "title": "Escolas",
+    "searchPlaceholder": "Buscar escolas...",
+    "empty": "Nenhuma escola cadastrada",
+    "addSchool": "Nova Escola",
+    "editSchool": "Editar Escola",
+    "name": "Nome",
+    "namePlaceholder": "Nome da escola",
+    "address": "Endereço",
+    "addressPlaceholder": "Endereço da escola",
+    "classCount_one": "{{count}} turma",
+    "classCount_other": "{{count}} turmas",
+    "deleteTitle": "Excluir escola",
+    "deleteMessage": "Deseja excluir \"{{name}}\"? Todas as turmas vinculadas também serão removidas."
+  },
+  "classes": {
+    "subtitle_one": "{{count}} turma",
+    "subtitle_other": "{{count}} turmas",
+    "searchPlaceholder": "Buscar turmas...",
+    "empty": "Nenhuma turma cadastrada",
+    "addClass": "Nova Turma",
+    "editClass": "Editar Turma",
+    "name": "Nome",
+    "namePlaceholder": "Nome da turma",
+    "shift": "Turno",
+    "schoolYear": "Ano Letivo",
+    "shifts": {
+      "morning": "Manhã",
+      "afternoon": "Tarde",
+      "evening": "Noite"
+    },
+    "deleteTitle": "Excluir turma",
+    "deleteMessage": "Deseja excluir \"{{name}}\"?"
+  },
+  "validation": {
+    "nameRequired": "Nome é obrigatório",
+    "addressRequired": "Endereço é obrigatório",
+    "shiftRequired": "Turno é obrigatório",
+    "shiftInvalid": "Turno inválido",
+    "schoolYearRequired": "Ano letivo é obrigatório",
+    "schoolYearMin": "Ano letivo mínimo é 2000",
+    "schoolYearMax": "Ano letivo máximo é 2100"
+  },
+  "errors": {
+    "generic": "Ocorreu um erro. Tente novamente."
+  },
+  "common": {
+    "cancel": "Cancelar",
+    "delete": "Excluir",
+    "save": "Salvar",
+    "saving": "Salvando..."
+  }
+}

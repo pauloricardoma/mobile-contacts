@@ -1,0 +1,4 @@
+export const QUERY_KEYS = {
+  SCHOOLS: "SCHOOLS_QUERY_KEY",
+  CLASSES: "CLASSES_QUERY_KEY",
+}

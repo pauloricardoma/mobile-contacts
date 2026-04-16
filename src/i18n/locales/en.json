@@ -1,0 +1,54 @@
+{
+  "schools": {
+    "title": "Schools",
+    "searchPlaceholder": "Search schools...",
+    "empty": "No schools registered",
+    "addSchool": "New School",
+    "editSchool": "Edit School",
+    "name": "Name",
+    "namePlaceholder": "School name",
+    "address": "Address",
+    "addressPlaceholder": "School address",
+    "classCount_one": "{{count}} class",
+    "classCount_other": "{{count}} classes",
+    "deleteTitle": "Delete school",
+    "deleteMessage": "Delete \"{{name}}\"? All associated classes will also be removed."
+  },
+  "classes": {
+    "subtitle_one": "{{count}} class",
+    "subtitle_other": "{{count}} classes",
+    "searchPlaceholder": "Search classes...",
+    "empty": "No classes registered",
+    "addClass": "New Class",
+    "editClass": "Edit Class",
+    "name": "Name",
+    "namePlaceholder": "Class name",
+    "shift": "Shift",
+    "schoolYear": "School Year",
+    "shifts": {
+      "morning": "Morning",
+      "afternoon": "Afternoon",
+      "evening": "Evening"
+    },
+    "deleteTitle": "Delete class",
+    "deleteMessage": "Delete \"{{name}}\"?"
+  },
+  "validation": {
+    "nameRequired": "Name is required",
+    "addressRequired": "Address is required",
+    "shiftRequired": "Shift is required",
+    "shiftInvalid": "Invalid shift",
+    "schoolYearRequired": "School year is required",
+    "schoolYearMin": "Minimum school year is 2000",
+    "schoolYearMax": "Maximum school year is 2100"
+  },
+  "errors": {
+    "generic": "An error occurred. Please try again."
+  },
+  "common": {
+    "cancel": "Cancel",
+    "delete": "Delete",
+    "save": "Save",
+    "saving": "Saving..."
+  }
+}

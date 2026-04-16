@@ -1,0 +1,71 @@
+export const schoolSeeds = [
+  {
+    id: "1",
+    name: "Escola Municipal João da Silva",
+    address: "Rua das Flores, 123 - Centro",
+    createdAt: "2026-01-10T10:00:00.000Z",
+    updatedAt: "2026-01-10T10:00:00.000Z",
+  },
+  {
+    id: "2",
+    name: "Escola Municipal Maria Oliveira",
+    address: "Av. Brasil, 456 - Jardim América",
+    createdAt: "2026-02-15T14:30:00.000Z",
+    updatedAt: "2026-02-15T14:30:00.000Z",
+  },
+  {
+    id: "3",
+    name: "Escola Estadual Pedro Santos",
+    address: "Rua Amazonas, 789 - Vila Nova",
+    createdAt: "2026-03-20T08:00:00.000Z",
+    updatedAt: "2026-03-20T08:00:00.000Z",
+  },
+];
+
+export const classSeeds = [
+  {
+    id: "1",
+    schoolId: "1",
+    name: "Turma A",
+    shift: "morning",
+    schoolYear: 2026,
+    createdAt: "2026-01-10T10:00:00.000Z",
+    updatedAt: "2026-01-10T10:00:00.000Z",
+  },
+  {
+    id: "2",
+    schoolId: "1",
+    name: "Turma B",
+    shift: "afternoon",
+    schoolYear: 2026,
+    createdAt: "2026-01-10T10:00:00.000Z",
+    updatedAt: "2026-01-10T10:00:00.000Z",
+  },
+  {
+    id: "3",
+    schoolId: "2",
+    name: "Turma C",
+    shift: "morning",
+    schoolYear: 2026,
+    createdAt: "2026-02-15T14:30:00.000Z",
+    updatedAt: "2026-02-15T14:30:00.000Z",
+  },
+  {
+    id: "4",
+    schoolId: "2",
+    name: "Turma D",
+    shift: "evening",
+    schoolYear: 2025,
+    createdAt: "2026-02-15T14:30:00.000Z",
+    updatedAt: "2026-02-15T14:30:00.000Z",
+  },
+  {
+    id: "5",
+    schoolId: "3",
+    name: "Turma E",
+    shift: "afternoon",
+    schoolYear: 2026,
+    createdAt: "2026-03-20T08:00:00.000Z",
+    updatedAt: "2026-03-20T08:00:00.000Z",
+  },
+];
