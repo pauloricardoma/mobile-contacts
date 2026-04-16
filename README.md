@@ -215,8 +215,11 @@ synced INTEGER DEFAULT 0, created_at DATETIME, updated_at DATETIME
 
 ## O que melhoraria com mais tempo
 
-- **CI/CD** — GitHub Actions com lint, testes e build automatico
+- **CI/CD** — GitHub Actions com lint, testes e build automatico OU expo eas
 - **Testes E2E** — Detox ou Maestro para fluxos criticos
 - **Mais cobertura de testes** — Ampliar testes para repositories, services e hooks
-- **Layout responsivo para tablet** — Adaptar layouts para telas maiores
-- **Dark mode** — Suporte a tema escuro
+
+## Screenshots
+
+<img width="1080" height="2400" alt="Screenshot_1776337242" src="https://github.com/user-attachments/assets/6253505f-d4fa-48c6-9f02-e5ac68abed1b" />
+<img width="1080" height="2400" alt="Screenshot_1776337263" src="https://github.com/user-attachments/assets/156900e9-1bf8-463c-896c-73a42f6b93c7" />
